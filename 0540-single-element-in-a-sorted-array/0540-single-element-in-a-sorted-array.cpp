@@ -1,22 +1,24 @@
 class Solution {
 public:
     int singleNonDuplicate(vector<int>& nums) {
-        int low= 0 ; 
-        int high  = nums.size()-1 ; 
-        int mid ; 
         int n = nums.size();
-        while(low<high){
-            mid = low+(high-low)/2; 
-           
-            if((mid%2)!=0){
-                mid++;
+        int low = 0 , high = nums.size(); 
+        while(low<=high){
+            int mid = low +(high - low)/2;
+            if( mid+1 < n and mid-1 >=0 and  nums[mid] != nums[mid-1] and nums[mid] !=  nums[mid+1]){
+                return nums[mid];
             }
-            if(nums[mid-1]==nums[mid]){
-                high=mid-2;
-            }else{
-                low=mid+1;
+            bool first = (mid+1 < n and nums[mid] == nums[mid+1] ) ? true : false;
+
+            if( first ){
+                if(mid%2 == 0 ) low = mid+2;
+                else high = mid-1;
+            }
+            else{
+                if( mid%2 == 0 ) high = mid-2;
+                else low = mid+1;
             }
         }
-            return nums[high];
+        return nums[low];
     }
 };
