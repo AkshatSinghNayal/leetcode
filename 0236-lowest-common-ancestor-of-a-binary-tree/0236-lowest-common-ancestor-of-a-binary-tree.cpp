@@ -10,20 +10,22 @@
 class Solution {
 public:
 
-    TreeNode* dfs(TreeNode* root, TreeNode* p, TreeNode* q){
-        if(!root ) return nullptr;
-        if( root == p or root == q ){
-            return root ; 
-        }
+    TreeNode* solve(TreeNode* root, TreeNode* p, TreeNode* q){
+        //base
+        if(!root) return nullptr;
 
-        TreeNode* left = dfs(root->left , p , q ); 
-        TreeNode* right= dfs(root->right , p , q ); 
+        if(root == p or root == q ) return root;
+
+        TreeNode* left  = solve(root->left , p, q); 
+        TreeNode* right = solve(root->right , p,q ); 
 
         if(left and right ) return root;
-        return (left ) ? left : right;
+        return (left) ? left : right;
+
     }
 
     TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
-        return dfs(root , p , q ); 
+        if(!root) return root; 
+        return solve(root,p,q); 
     }
 };
