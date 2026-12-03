@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AkshatSinghNayal/leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1590-make-sum-divisible-by-p](https://github.com/AkshatSinghNayal/leetcode/tree/master/1590-make-sum-divisible-by-p) |
 | [1635-number-of-good-pairs](https://github.com/AkshatSinghNayal/leetcode/tree/master/1635-number-of-good-pairs) |
+| [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/AkshatSinghNayal/leetcode/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/AkshatSinghNayal/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2121-intervals-between-identical-elements](https://github.com/AkshatSinghNayal/leetcode/tree/master/2121-intervals-between-identical-elements) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AkshatSinghNayal/leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -703,6 +704,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/AkshatSinghNayal/leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1872-stone-game-viii](https://github.com/AkshatSinghNayal/leetcode/tree/master/1872-stone-game-viii) |
 | [1920-build-array-from-permutation](https://github.com/AkshatSinghNayal/leetcode/tree/master/1920-build-array-from-permutation) |
+| [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/AkshatSinghNayal/leetcode/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/AkshatSinghNayal/leetcode/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2050-parallel-courses-iii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2050-parallel-courses-iii) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/AkshatSinghNayal/leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
@@ -1191,6 +1193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1631-path-with-minimum-effort](https://github.com/AkshatSinghNayal/leetcode/tree/master/1631-path-with-minimum-effort) |
 | [1642-furthest-building-you-can-reach](https://github.com/AkshatSinghNayal/leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/AkshatSinghNayal/leetcode/tree/master/1851-minimum-interval-to-include-each-query) |
+| [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/AkshatSinghNayal/leetcode/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/AkshatSinghNayal/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2327-largest-number-after-digit-swaps-by-parity](https://github.com/AkshatSinghNayal/leetcode/tree/master/2327-largest-number-after-digit-swaps-by-parity) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AkshatSinghNayal/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
