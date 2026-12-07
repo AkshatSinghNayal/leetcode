@@ -28,17 +28,16 @@ public:
 
                 if(i-1 >= 0 and nums[i-1] > 0){
                     nums[i-1] = -1;
+                     globalCount++;
                 }
                 else if(i+1 < n and nums[i+1] > 0){
                     nums[i+1] = -1;
+                     globalCount++;
                 }
                
             }
         }
 
-        for(auto& it : nums){
-            if(it == -1) globalCount++;
-        }
 
         return globalCount;
     }
