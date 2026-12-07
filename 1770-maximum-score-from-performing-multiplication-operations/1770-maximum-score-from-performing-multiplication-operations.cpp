@@ -17,24 +17,21 @@ public:
     int maximumScore(vector<int>& nums, vector<int>& mul) {
          int n = nums.size(), m = mul.size();
 
-        vector<int> next(m+1, 0);
-        vector<int> curr(m+1, 0);
+        vector<vector<int>> dp(m+1, vector<int>(m+1, 0));
 
         for(int op = m-1; op >= 0; op--) {
             for(int start = 0; start <= op; start++) {
 
                 int end = n-1-(op-start);
 
-                int left = nums[start]*mul[op]+ next[start+1];
+                int left = nums[start]*mul[op]+ dp[op+1][start+1];
 
-                int right = nums[end]*mul[op]+ next[start];
+                int right = nums[end]*mul[op]+ dp[op+1][start];
 
-                curr[start] = max(left, right);
+                dp[op][start] = max(left, right);
             }
-
-            swap(curr, next);
         }
 
-        return next[0];
+        return dp[0][0];
     }
 };
