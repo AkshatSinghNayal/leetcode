@@ -28,7 +28,7 @@ public:
             for(int j = i; j<n and j-i+1 <= k ; j++ ){
                 maxi = max(maxi , nums[j]); 
                 int temp = (j-i+1)*maxi; 
-                result = max(result , temp+solve(nums,dp,j+1 , k , n )); 
+                result = max(result , temp+dp[j+1]); 
             }
             dp[i] = result;
         }
