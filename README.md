@@ -625,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0778-swim-in-rising-water](https://github.com/AkshatSinghNayal/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0792-binary-search](https://github.com/AkshatSinghNayal/leetcode/tree/master/0792-binary-search) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/AkshatSinghNayal/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
+| [0813-largest-sum-of-averages](https://github.com/AkshatSinghNayal/leetcode/tree/master/0813-largest-sum-of-averages) |
 | [0827-making-a-large-island](https://github.com/AkshatSinghNayal/leetcode/tree/master/0827-making-a-large-island) |
 | [0846-hand-of-straights](https://github.com/AkshatSinghNayal/leetcode/tree/master/0846-hand-of-straights) |
 | [0851-loud-and-rich](https://github.com/AkshatSinghNayal/leetcode/tree/master/0851-loud-and-rich) |
@@ -1058,6 +1059,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0741-cherry-pickup](https://github.com/AkshatSinghNayal/leetcode/tree/master/0741-cherry-pickup) |
 | [0746-min-cost-climbing-stairs](https://github.com/AkshatSinghNayal/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AkshatSinghNayal/leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0813-largest-sum-of-averages](https://github.com/AkshatSinghNayal/leetcode/tree/master/0813-largest-sum-of-averages) |
 | [0877-stone-game](https://github.com/AkshatSinghNayal/leetcode/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/AkshatSinghNayal/leetcode/tree/master/0879-profitable-schemes) |
 | [0907-sum-of-subarray-minimums](https://github.com/AkshatSinghNayal/leetcode/tree/master/0907-sum-of-subarray-minimums) |
@@ -1389,6 +1391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0560-subarray-sum-equals-k](https://github.com/AkshatSinghNayal/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/AkshatSinghNayal/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0731-my-calendar-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0731-my-calendar-ii) |
+| [0813-largest-sum-of-averages](https://github.com/AkshatSinghNayal/leetcode/tree/master/0813-largest-sum-of-averages) |
 | [0930-binary-subarrays-with-sum](https://github.com/AkshatSinghNayal/leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0966-binary-subarrays-with-sum](https://github.com/AkshatSinghNayal/leetcode/tree/master/0966-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/AkshatSinghNayal/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
