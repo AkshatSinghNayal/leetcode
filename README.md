@@ -731,6 +731,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/AkshatSinghNayal/leetcode/tree/master/2219-maximum-number-of-words-found-in-sentences) |
 | [2227-sum-of-subarray-ranges](https://github.com/AkshatSinghNayal/leetcode/tree/master/2227-sum-of-subarray-ranges) |
 | [2239-find-closest-number-to-zero](https://github.com/AkshatSinghNayal/leetcode/tree/master/2239-find-closest-number-to-zero) |
+| [2256-minimum-average-difference](https://github.com/AkshatSinghNayal/leetcode/tree/master/2256-minimum-average-difference) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/AkshatSinghNayal/leetcode/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2293-min-max-game](https://github.com/AkshatSinghNayal/leetcode/tree/master/2293-min-max-game) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AkshatSinghNayal/leetcode/tree/master/2302-count-subarrays-with-score-less-than-k) |
@@ -1408,6 +1409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1854-maximum-population-year](https://github.com/AkshatSinghNayal/leetcode/tree/master/1854-maximum-population-year) |
 | [1872-stone-game-viii](https://github.com/AkshatSinghNayal/leetcode/tree/master/1872-stone-game-viii) |
 | [2121-intervals-between-identical-elements](https://github.com/AkshatSinghNayal/leetcode/tree/master/2121-intervals-between-identical-elements) |
+| [2256-minimum-average-difference](https://github.com/AkshatSinghNayal/leetcode/tree/master/2256-minimum-average-difference) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AkshatSinghNayal/leetcode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/AkshatSinghNayal/leetcode/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2574-left-and-right-sum-differences](https://github.com/AkshatSinghNayal/leetcode/tree/master/2574-left-and-right-sum-differences) |
