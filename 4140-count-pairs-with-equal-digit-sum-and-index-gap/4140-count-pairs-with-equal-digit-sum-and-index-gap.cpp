@@ -13,26 +13,22 @@ public:
             }
             mp[temp].push_back(i);
         }
-        for (auto& [ele, arr] : mp) {
-    int size = arr.size();
-
-    for (int i = 0; i < size; i++) {
-        int left = i + 1, right = size - 1;
-
-        while (left <= right) {
-            int mid = left + (right - left) / 2;
-
-            if (arr[mid] - arr[i] >= d) {
-                right = mid - 1;
-            }
-            else {
-                left = mid + 1;
+        for(auto&[ ele , arr ] : mp ){
+            int size = arr.size(); 
+            for(int i =0 ; i<size ;i++ ){
+                int low = i , high = size-1; 
+                while(low<=high){
+                    int mid = low+(high-low)/2; 
+                    if(arr[mid]-arr[i] >= d){
+                        high = mid-1; 
+                    }
+                    else{
+                        low = mid+1; 
+                    }
+                }
+                count+=(size-low);
             }
         }
-
-        count += size - left;
-    }
-}
         return count;
     }
 };
