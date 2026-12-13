@@ -32,7 +32,7 @@ public:
         vector<vector<int>>dp(n+1,vector<int>(n+2,0)); 
         
         for(int i = n-1; i>=0 ;i-- ){
-            for(int prev = -1; prev <n ; prev++  ){
+            for(int prev = i-1; prev >= -1; prev--){
                 int take = ( prev == -1 or check(abs(nums[i]-nums[prev])) ) ? 1+ dp[i+1][i+1] : 0; 
                 int notTake = dp[i+1][prev+1] ;
 
