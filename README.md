@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0049-group-anagrams](https://github.com/AkshatSinghNayal/leetcode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/AkshatSinghNayal/leetcode/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AkshatSinghNayal/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/AkshatSinghNayal/leetcode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/AkshatSinghNayal/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/AkshatSinghNayal/leetcode/tree/master/0133-clone-graph) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0076-minimum-window-substring](https://github.com/AkshatSinghNayal/leetcode/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/AkshatSinghNayal/leetcode/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/AkshatSinghNayal/leetcode/tree/master/0115-distinct-subsequences) |
+| [0126-word-ladder-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/AkshatSinghNayal/leetcode/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/AkshatSinghNayal/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/AkshatSinghNayal/leetcode/tree/master/0139-word-break) |
@@ -1239,6 +1241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0078-subsets](https://github.com/AkshatSinghNayal/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0113-path-sum-ii) |
+| [0126-word-ladder-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/AkshatSinghNayal/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0140-word-break-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/AkshatSinghNayal/leetcode/tree/master/0301-remove-invalid-parentheses) |
@@ -1637,6 +1640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/AkshatSinghNayal/leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AkshatSinghNayal/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/AkshatSinghNayal/leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0126-word-ladder-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/AkshatSinghNayal/leetcode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/AkshatSinghNayal/leetcode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/AkshatSinghNayal/leetcode/tree/master/0133-clone-graph) |
@@ -2030,4 +2034,8 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AkshatSinghNayal/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0126-word-ladder-ii) |
 <!---LeetCode Topics End-->
