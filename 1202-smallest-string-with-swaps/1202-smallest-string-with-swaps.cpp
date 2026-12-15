@@ -1,10 +1,11 @@
 class DSU{
     public:
-    unordered_map<int,int>parent; 
-    string ss ; 
-     DSU(int V){
-        for(int i= 0;i<=V; i++ ){
-            parent[i] = i; 
+    vector<int> parent;
+    string ss;
+    DSU(int V) {
+        parent.resize(V);
+        for (int i = 0; i < V; i++) {
+            parent[i] = i;
         }
     }
 
@@ -33,7 +34,7 @@ class DSU{
 class Solution {
 public:
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
-        int n = pairs.size(); 
+        int n = s.size();
         if(n==0) return s;
         DSU d(n+1); 
         d.ss = s; 
