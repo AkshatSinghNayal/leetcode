@@ -19,17 +19,14 @@ public:
         }
         if(k == 0){
         int maxi = nums[i];
-        int sum = 0;
+        int sum = 0; 
 
         for(int idx = i; idx < n; idx++){
-            maxi = max(maxi, nums[idx]);
+            sum += nums[idx]; 
+            maxi = max(maxi , nums[idx]);
         }
 
-        for(int idx = i; idx < n; idx++){
-            sum += maxi - nums[idx];
-        }
-
-        return dp[i][k] = sum;
+        return dp[i][k] = maxi*(n-i)-sum;
     }
         return dp[i][k] = result;
     }
