@@ -2077,4 +2077,12 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0126-word-ladder-ii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/AkshatSinghNayal/leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/AkshatSinghNayal/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
