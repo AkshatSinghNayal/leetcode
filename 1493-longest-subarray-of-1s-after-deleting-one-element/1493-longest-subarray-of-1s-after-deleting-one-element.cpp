@@ -1,23 +1,34 @@
 class Solution {
 public:
-    int longestSubarray(vector<int>& nums) {
-        int count =0 ; 
-        int count1 = 0; 
-        int maxi = INT_MIN;
-        int left=0 , right =0 , n = nums.size(); 
-        while(right<n){
-            if(nums[right] == 0 ){
-                count++; 
-            }
-            if(nums[right] ==  1 ) count1++; 
-            while(count>1 and left < right ){
-                if(nums[left] == 0  ) count--; 
-                left++; 
-            }
-            cout<< right-left-count+1 << " ";
-            maxi = max(maxi , right-left-count+1);
-            right++; 
+
+    int solve(vector<int>&nums,vector<vector<int>>&dp, int i , int n , int del){
+        if(i>=n) return 0; 
+        if(dp[i][del] !=-1 ) return dp[i][del]; 
+        int result =0 ; 
+        if(nums[i] == 0 and del ){
+            return dp[i][del] = solve(nums,dp,i+1,n,0); 
         }
-        return (maxi == INT_MIN) ? 0 : ( maxi == n ) ? maxi-1 : maxi ;
+        else{
+            if(nums[i] == 1 ){
+                result = 1+solve(nums,dp,i+1,n,del); 
+            }
+        }
+        return dp[i][del] = result;
+    }
+
+    int longestSubarray(vector<int>& nums) {
+        int n = nums.size(); 
+        vector<vector<int>>dp(n,vector<int>(2,-1)); 
+
+        int result = 0; 
+        for(int i  =0 ;i<n; i++ ){
+            if(nums[i] == 0){
+                result = max(result,solve(nums,dp,i,n,0)); 
+            }
+            else{
+                result = max(result,solve(nums,dp,i,n,1)); 
+            }
+        }     
+        return result==n ? result-1 : result;
     }
 };
