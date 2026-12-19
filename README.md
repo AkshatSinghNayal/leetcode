@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [2351-first-letter-to-appear-twice](https://github.com/AkshatSinghNayal/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [2418-sort-the-people](https://github.com/AkshatSinghNayal/leetcode/tree/master/2418-sort-the-people) |
 | [2540-minimum-common-value](https://github.com/AkshatSinghNayal/leetcode/tree/master/2540-minimum-common-value) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/AkshatSinghNayal/leetcode/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/AkshatSinghNayal/leetcode/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2615-sum-of-distances](https://github.com/AkshatSinghNayal/leetcode/tree/master/2615-sum-of-distances) |
 | [2716-minimize-string-length](https://github.com/AkshatSinghNayal/leetcode/tree/master/2716-minimize-string-length) |
@@ -762,6 +763,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [2498-frog-jump-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2498-frog-jump-ii) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/AkshatSinghNayal/leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2540-minimum-common-value](https://github.com/AkshatSinghNayal/leetcode/tree/master/2540-minimum-common-value) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/AkshatSinghNayal/leetcode/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/AkshatSinghNayal/leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/AkshatSinghNayal/leetcode/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2615-sum-of-distances](https://github.com/AkshatSinghNayal/leetcode/tree/master/2615-sum-of-distances) |
@@ -1019,6 +1021,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1854-maximum-population-year](https://github.com/AkshatSinghNayal/leetcode/tree/master/1854-maximum-population-year) |
 | [2347-best-poker-hand](https://github.com/AkshatSinghNayal/leetcode/tree/master/2347-best-poker-hand) |
 | [2351-first-letter-to-appear-twice](https://github.com/AkshatSinghNayal/leetcode/tree/master/2351-first-letter-to-appear-twice) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/AkshatSinghNayal/leetcode/tree/master/2547-minimum-cost-to-split-an-array) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/AkshatSinghNayal/leetcode/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/AkshatSinghNayal/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3926-count-valid-word-occurrences](https://github.com/AkshatSinghNayal/leetcode/tree/master/3926-count-valid-word-occurrences) |
@@ -1108,6 +1111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1959-minimum-total-space-wasted-with-k-resizing-operations](https://github.com/AkshatSinghNayal/leetcode/tree/master/1959-minimum-total-space-wasted-with-k-resizing-operations) |
 | [2050-parallel-courses-iii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2050-parallel-courses-iii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AkshatSinghNayal/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/AkshatSinghNayal/leetcode/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/AkshatSinghNayal/leetcode/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2742-painting-the-walls](https://github.com/AkshatSinghNayal/leetcode/tree/master/2742-painting-the-walls) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AkshatSinghNayal/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
