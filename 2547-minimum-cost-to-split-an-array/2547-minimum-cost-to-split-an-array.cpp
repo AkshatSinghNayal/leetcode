@@ -1,10 +1,10 @@
 class Solution {
 public:
 
-    int solve(vector<int>& nums, map<pair<int,int>,int>&dp, int i , int n , int k){
+    int solve(vector<int>& nums, vector<int>&dp, int i , int n , int k){
         if(i>=n  ) return 0 ; 
 
-        if(dp.count({i,k})) return dp[{i,k}]; 
+        if(dp[i]!=-1) return dp[i]; 
 
         unordered_map<int,int>mp; 
         int current= 0; 
@@ -19,12 +19,12 @@ public:
             result = min(result,k+current+solve(nums,dp,j+1,n,k)); 
         }
 
-        return dp[{i,k}] = result;
+        return dp[i] = result;
     }
 
     int minCost(vector<int>& nums, int k) {
         int n = nums.size(); 
-        map<pair<int,int>,int>dp; 
+        vector<int>dp(n,-1) ;
         return solve(nums,dp,0,n,k); 
     }
 };
