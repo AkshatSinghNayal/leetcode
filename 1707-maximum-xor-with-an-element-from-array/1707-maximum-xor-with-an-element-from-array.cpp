@@ -50,8 +50,7 @@ public:
             }
 
         }
-        if( current->temp.empty()) return -1; 
-        int maxi = INT_MIN; 
+        int maxi = INT_MIN;
         for(int i = current->temp.size()-1 ;i>=0 ;i-- ){
             if( current->temp[i] <= limit ){
                 maxi = current->temp[i]; 
@@ -73,7 +72,7 @@ public:
         int m = queries.size(); 
         vector<int>result(m); 
 
-        for(int i  =0 ;i< m; i++ ){
+        for(int i=0 ;i< m; i++ ){
             int ele = queries[i][0]; 
             int limit = queries[i][1]; 
 
