@@ -730,6 +730,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1872-stone-game-viii](https://github.com/AkshatSinghNayal/leetcode/tree/master/1872-stone-game-viii) |
 | [1920-build-array-from-permutation](https://github.com/AkshatSinghNayal/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/AkshatSinghNayal/leetcode/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
+| [1955-count-number-of-special-subsequences](https://github.com/AkshatSinghNayal/leetcode/tree/master/1955-count-number-of-special-subsequences) |
 | [1959-minimum-total-space-wasted-with-k-resizing-operations](https://github.com/AkshatSinghNayal/leetcode/tree/master/1959-minimum-total-space-wasted-with-k-resizing-operations) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/AkshatSinghNayal/leetcode/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2050-parallel-courses-iii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2050-parallel-courses-iii) |
@@ -1110,6 +1111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/AkshatSinghNayal/leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/AkshatSinghNayal/leetcode/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 | [1872-stone-game-viii](https://github.com/AkshatSinghNayal/leetcode/tree/master/1872-stone-game-viii) |
+| [1955-count-number-of-special-subsequences](https://github.com/AkshatSinghNayal/leetcode/tree/master/1955-count-number-of-special-subsequences) |
 | [1959-minimum-total-space-wasted-with-k-resizing-operations](https://github.com/AkshatSinghNayal/leetcode/tree/master/1959-minimum-total-space-wasted-with-k-resizing-operations) |
 | [2050-parallel-courses-iii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2050-parallel-courses-iii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AkshatSinghNayal/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
