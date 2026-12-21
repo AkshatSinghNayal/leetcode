@@ -2,8 +2,8 @@ class Solution {
 public:
 
     long long solve(vector<int>&nums,vector<vector<long long>>&dp , int i , int n ,int k){
-        if(i>=n ) return LLONG_MAX; 
-        if(dp[i][k]!=-1) return dp[i][k]; 
+        if(i>=n) return LLONG_MAX;
+        if(dp[i][k]!=-1) return dp[i][k];
 
         long long sum =0;
         long long result = LLONG_MAX; 
@@ -22,8 +22,10 @@ public:
         return dp[i][k] = result;
     }
 
-    long long minPartitionScore(vector<int>& nums, int k1) {
+long long minPartitionScore(vector<int>& nums, int k1) {
     int n = nums.size();
+
+    vector<long long> prev(n+1, LLONG_MAX);
 
     vector<long long> prefix(n+1, 0);
 
@@ -31,30 +33,33 @@ public:
         prefix[i+1] = prefix[i] + nums[i];
     }
 
-    vector<long long> dp(n+1, LLONG_MAX);
-
     // Base case: k == 1
-    for(int i = k1-1; i < n; i++) {
+    for(int i = n-1; i >= 0; i--) {
         long long sum = prefix[n] - prefix[i];
-        dp[i] = (sum*(sum+1))/2;
+        prev[i] = (sum*(sum+1))/2;
     }
 
     for(int k = 2; k <= k1; k++) {
-        for(int i = k1-k; i <= n-k; i++) {
 
+        vector<long long> curr(n+1, LLONG_MAX);
+
+        for(int i = n-k; i >= k1-k; i--) {
+
+            long long sum = 0;
             long long result = LLONG_MAX;
 
             for(int j = i; j <= n-k; j++) {
-                long long sum = prefix[j+1] - prefix[i];
+                sum += nums[j];
 
-                result = min(result,
-                    (sum*(sum+1))/2 + dp[j+1]);
+                result = min(result, (sum*(sum+1))/2 + prev[j+1]);
             }
 
-            dp[i] = result;
+            curr[i] = result;
         }
+
+        swap(prev, curr);
     }
 
-    return dp[0];
+    return prev[0];
 }
 };
