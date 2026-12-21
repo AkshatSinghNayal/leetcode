@@ -404,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0918-maximum-sum-circular-subarray](https://github.com/AkshatSinghNayal/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0973-k-closest-points-to-origin](https://github.com/AkshatSinghNayal/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
+| [3826-minimum-partition-score](https://github.com/AkshatSinghNayal/leetcode/tree/master/3826-minimum-partition-score) |
 ## Sorting
 |  |
 | ------- |
@@ -811,6 +812,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/AkshatSinghNayal/leetcode/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
 | [3781-maximum-score-after-binary-swaps](https://github.com/AkshatSinghNayal/leetcode/tree/master/3781-maximum-score-after-binary-swaps) |
+| [3826-minimum-partition-score](https://github.com/AkshatSinghNayal/leetcode/tree/master/3826-minimum-partition-score) |
 | [3834-merge-adjacent-equal-elements](https://github.com/AkshatSinghNayal/leetcode/tree/master/3834-merge-adjacent-equal-elements) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/AkshatSinghNayal/leetcode/tree/master/3847-find-the-score-difference-in-a-game) |
 | [3875-construct-uniform-parity-array-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -970,6 +972,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3733-minimum-time-to-complete-all-deliveries](https://github.com/AkshatSinghNayal/leetcode/tree/master/3733-minimum-time-to-complete-all-deliveries) |
+| [3826-minimum-partition-score](https://github.com/AkshatSinghNayal/leetcode/tree/master/3826-minimum-partition-score) |
 | [3932-count-k-th-roots-in-a-range](https://github.com/AkshatSinghNayal/leetcode/tree/master/3932-count-k-th-roots-in-a-range) |
 | [3934-smallest-unique-subarray](https://github.com/AkshatSinghNayal/leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
@@ -1123,6 +1126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AkshatSinghNayal/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AkshatSinghNayal/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3826-minimum-partition-score](https://github.com/AkshatSinghNayal/leetcode/tree/master/3826-minimum-partition-score) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/AkshatSinghNayal/leetcode/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
@@ -1373,6 +1377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0933-number-of-recent-calls](https://github.com/AkshatSinghNayal/leetcode/tree/master/0933-number-of-recent-calls) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/AkshatSinghNayal/leetcode/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/AkshatSinghNayal/leetcode/tree/master/2444-count-subarrays-with-fixed-bounds) |
+| [3826-minimum-partition-score](https://github.com/AkshatSinghNayal/leetcode/tree/master/3826-minimum-partition-score) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -1461,6 +1466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [2906-construct-product-matrix](https://github.com/AkshatSinghNayal/leetcode/tree/master/2906-construct-product-matrix) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/AkshatSinghNayal/leetcode/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3546-equal-sum-grid-partition-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3546-equal-sum-grid-partition-i) |
+| [3826-minimum-partition-score](https://github.com/AkshatSinghNayal/leetcode/tree/master/3826-minimum-partition-score) |
 | [3903-smallest-stable-index-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/3904-smallest-stable-index-ii) |
 ## Quickselect
@@ -1842,6 +1848,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0918-maximum-sum-circular-subarray](https://github.com/AkshatSinghNayal/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/AkshatSinghNayal/leetcode/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/AkshatSinghNayal/leetcode/tree/master/2444-count-subarrays-with-fixed-bounds) |
+| [3826-minimum-partition-score](https://github.com/AkshatSinghNayal/leetcode/tree/master/3826-minimum-partition-score) |
 ## Interactive
 |  |
 | ------- |
