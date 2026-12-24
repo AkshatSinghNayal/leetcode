@@ -398,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0190-reverse-bits](https://github.com/AkshatSinghNayal/leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/AkshatSinghNayal/leetcode/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AkshatSinghNayal/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0307-range-sum-query-mutable](https://github.com/AkshatSinghNayal/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0324-wiggle-sort-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/AkshatSinghNayal/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0372-super-pow](https://github.com/AkshatSinghNayal/leetcode/tree/master/0372-super-pow) |
@@ -579,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0280-wiggle-sort](https://github.com/AkshatSinghNayal/leetcode/tree/master/0280-wiggle-sort) |
 | [0283-move-zeroes](https://github.com/AkshatSinghNayal/leetcode/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/AkshatSinghNayal/leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0307-range-sum-query-mutable](https://github.com/AkshatSinghNayal/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/AkshatSinghNayal/leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0318-maximum-product-of-word-lengths](https://github.com/AkshatSinghNayal/leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0322-coin-change](https://github.com/AkshatSinghNayal/leetcode/tree/master/0322-coin-change) |
@@ -1360,6 +1362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [0225-implement-stack-using-queues](https://github.com/AkshatSinghNayal/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/AkshatSinghNayal/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/AkshatSinghNayal/leetcode/tree/master/0295-find-median-from-data-stream) |
+| [0307-range-sum-query-mutable](https://github.com/AkshatSinghNayal/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0355-design-twitter](https://github.com/AkshatSinghNayal/leetcode/tree/master/0355-design-twitter) |
 | [0677-map-sum-pairs](https://github.com/AkshatSinghNayal/leetcode/tree/master/0677-map-sum-pairs) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/AkshatSinghNayal/leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -1893,6 +1896,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 ## Segment Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/AkshatSinghNayal/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/AkshatSinghNayal/leetcode/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0731-my-calendar-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/AkshatSinghNayal/leetcode/tree/master/0732-my-calendar-iii) |
@@ -1956,6 +1960,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/AkshatSinghNayal/leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/AkshatSinghNayal/leetcode/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Bipartite Graph
@@ -2101,4 +2106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/AkshatSinghNayal/leetcode/tree/master/0322-coin-change) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/AkshatSinghNayal/leetcode/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
