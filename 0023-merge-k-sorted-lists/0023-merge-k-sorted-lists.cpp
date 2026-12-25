@@ -11,24 +11,21 @@
 class Solution {
 public:
     ListNode* mergeKLists(vector<ListNode*>& lists) {
-        priority_queue< pair< int , ListNode* > , vector< pair < int , ListNode* >> , greater< pair<int, ListNode*>> > pq ; 
-
-        for(int i = 0; i < lists.size(); i++) {
-    if(lists[i]) pq.push({lists[i]->val, lists[i]}); // take care of the empty or the null list here ->>>> forgot one time next time b careful ; 
-}
-
-
-        ListNode* dummy = new ListNode ( -1 ) ; 
-        ListNode* temp =dummy ; 
-        while( !pq.empty()){
-           auto [val , node] = pq.top(); 
-           temp->next = node ; 
-           temp = temp->next ;
-           pq.pop();
-            if( node->next ){
-                pq.push({node->next->val , node->next}); 
-            } 
+        priority_queue<pair<int,ListNode*>,vector<pair<int,ListNode*>>,greater<pair<int,ListNode*>>>pq; 
+        for(auto& it : lists){
+            ListNode* current = it; 
+            while(current){
+                pq.push({current->val , current}); 
+                current = current->next;
+            }
         }
-        return dummy->next; 
+        ListNode* dummy = new ListNode(-1); 
+        ListNode* head = dummy;
+        while(!pq.empty()){
+            auto[ value , point] = pq.top(); pq.pop();
+            dummy->next = point; 
+            dummy = dummy->next;
+        }
+        return head->next;
     }
 };
