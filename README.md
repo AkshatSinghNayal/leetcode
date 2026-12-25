@@ -910,6 +910,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/AkshatSinghNayal/leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3360-stone-removal-game](https://github.com/AkshatSinghNayal/leetcode/tree/master/3360-stone-removal-game) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AkshatSinghNayal/leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3547-maximum-sum-of-edge-values-in-a-graph](https://github.com/AkshatSinghNayal/leetcode/tree/master/3547-maximum-sum-of-edge-values-in-a-graph) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/AkshatSinghNayal/leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/AkshatSinghNayal/leetcode/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/AkshatSinghNayal/leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -1194,6 +1195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [2498-frog-jump-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2498-frog-jump-ii) |
 | [3074-apple-redistribution-into-boxes](https://github.com/AkshatSinghNayal/leetcode/tree/master/3074-apple-redistribution-into-boxes) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/AkshatSinghNayal/leetcode/tree/master/3075-maximize-happiness-of-selected-children) |
+| [3547-maximum-sum-of-edge-values-in-a-graph](https://github.com/AkshatSinghNayal/leetcode/tree/master/3547-maximum-sum-of-edge-values-in-a-graph) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3689-maximum-total-subarray-value-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3689-maximum-total-subarray-value-i) |
@@ -1833,6 +1835,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1791-find-center-of-star-graph](https://github.com/AkshatSinghNayal/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2050-parallel-courses-iii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2050-parallel-courses-iii) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/AkshatSinghNayal/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [3547-maximum-sum-of-edge-values-in-a-graph](https://github.com/AkshatSinghNayal/leetcode/tree/master/3547-maximum-sum-of-edge-values-in-a-graph) |
 ## Shortest Path
 |  |
 | ------- |
