@@ -2113,4 +2113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/AkshatSinghNayal/leetcode/tree/master/0307-range-sum-query-mutable) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AkshatSinghNayal/leetcode/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
