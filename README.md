@@ -367,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [2227-sum-of-subarray-ranges](https://github.com/AkshatSinghNayal/leetcode/tree/master/2227-sum-of-subarray-ranges) |
 | [2454-next-greater-element-iv](https://github.com/AkshatSinghNayal/leetcode/tree/master/2454-next-greater-element-iv) |
 | [2865-beautiful-towers-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/2865-beautiful-towers-i) |
+| [2866-beautiful-towers-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2866-beautiful-towers-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AkshatSinghNayal/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3834-merge-adjacent-equal-elements](https://github.com/AkshatSinghNayal/leetcode/tree/master/3834-merge-adjacent-equal-elements) |
 ## Recursion
@@ -785,6 +786,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [2812-find-the-safest-path-in-a-grid](https://github.com/AkshatSinghNayal/leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2845-count-of-interesting-subarrays](https://github.com/AkshatSinghNayal/leetcode/tree/master/2845-count-of-interesting-subarrays) |
 | [2865-beautiful-towers-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/2865-beautiful-towers-i) |
+| [2866-beautiful-towers-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2866-beautiful-towers-ii) |
 | [2906-construct-product-matrix](https://github.com/AkshatSinghNayal/leetcode/tree/master/2906-construct-product-matrix) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/AkshatSinghNayal/leetcode/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
@@ -1410,6 +1412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [2227-sum-of-subarray-ranges](https://github.com/AkshatSinghNayal/leetcode/tree/master/2227-sum-of-subarray-ranges) |
 | [2454-next-greater-element-iv](https://github.com/AkshatSinghNayal/leetcode/tree/master/2454-next-greater-element-iv) |
 | [2865-beautiful-towers-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/2865-beautiful-towers-i) |
+| [2866-beautiful-towers-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/2866-beautiful-towers-ii) |
 ## Sliding Window
 |  |
 | ------- |
