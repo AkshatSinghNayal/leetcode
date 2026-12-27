@@ -320,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AkshatSinghNayal/leetcode/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3781-maximum-score-after-binary-swaps](https://github.com/AkshatSinghNayal/leetcode/tree/master/3781-maximum-score-after-binary-swaps) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkshatSinghNayal/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AkshatSinghNayal/leetcode/tree/master/3894-traffic-signal-color) |
 | [3926-count-valid-word-occurrences](https://github.com/AkshatSinghNayal/leetcode/tree/master/3926-count-valid-word-occurrences) |
 | [3931-check-adjacent-digit-differences](https://github.com/AkshatSinghNayal/leetcode/tree/master/3931-check-adjacent-digit-differences) |
 ## Stack
@@ -927,6 +928,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [3871-count-commas-in-range-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/AkshatSinghNayal/leetcode/tree/master/3894-traffic-signal-color) |
 | [3932-count-k-th-roots-in-a-range](https://github.com/AkshatSinghNayal/leetcode/tree/master/3932-count-k-th-roots-in-a-range) |
 | [3936-split-array-by-prime-indices](https://github.com/AkshatSinghNayal/leetcode/tree/master/3936-split-array-by-prime-indices) |
 ## Binary Search
@@ -1361,6 +1363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/AkshatSinghNayal/leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3834-merge-adjacent-equal-elements](https://github.com/AkshatSinghNayal/leetcode/tree/master/3834-merge-adjacent-equal-elements) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/AkshatSinghNayal/leetcode/tree/master/3847-find-the-score-difference-in-a-game) |
+| [3894-traffic-signal-color](https://github.com/AkshatSinghNayal/leetcode/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
