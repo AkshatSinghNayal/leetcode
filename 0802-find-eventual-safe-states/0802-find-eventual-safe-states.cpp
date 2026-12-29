@@ -20,7 +20,7 @@ public:
             for(auto& it  : mp[node]){
                 if(rec[it]==1){
                     rec[node] = 0; 
-                    return false;
+                    return memo[node] = false;
                 }
                 flag = (solve(it) == true and flag == true) ? true : false;
             }
