@@ -1,33 +1,41 @@
 class Solution {
 public:
     vector<int> eventualSafeNodes(vector<vector<int>>& graph) {
-        unordered_map<int,vector<int>>mp;
-        int n =  graph.size();
-        vector<int>ind(n);
-
-        for(int i  = 0 ;i<n ;i++ ){
+        unordered_map<int,vector<int>>mp; 
+        int n = graph.size(); 
+        for(int i  =0 ;i<n; i++ ){
             for(auto& it : graph[i]){
-                mp[it].push_back(i);
-                ind[i]++;
+                mp[i].push_back(it); 
             }
         }
-        queue<int>q;
-        vector<int>ans; 
+        unordered_map<int,bool>memo;
+        vector<int>vis(n,0),rec(n,0);
+        set<int> ans;
+        function<bool(int)> solve = [&](int node) -> bool {
+            if(memo.count(node)) return memo[node];
+            vis[node] = 1;
+            rec[node] = 1;
 
-        for(int i  = 0 ;i<n; i++ ){
-            if(ind[i] == 0  ) q.push(i);
-        }
-
-        while(!q.empty()){
-            auto node = q.front() ;q.pop(); 
-            ans.push_back(node); 
-
-            for(auto& it : mp[node]){
-                ind[it]--; 
-                if(ind[it] == 0 ) q.push(it); 
+            bool flag = true;
+            for(auto& it  : mp[node]){
+                if(rec[it]==1){
+                    rec[node] = 0; 
+                    return false;
+                }
+                flag = (solve(it) == true and flag == true) ? true : false;
             }
+            rec[node] = 0; 
+            if(flag) ans.insert(node); 
+            return memo[node] = flag;
+        }; 
+
+        for(int i  =0 ;i<n; i++ ){
+            if(vis[i]) continue;
+            bool temp = solve(i);
         }
-        sort(ans.begin() , ans.end());
-        return ans;
+        
+        vector<int>result;
+        for(auto& it : ans) result.push_back(it); 
+        return result; 
     }
 };
