@@ -9,12 +9,12 @@ public:
             list[it[1]].push_back(it[0]);
         }
 
-        function<bool(int)> visit = [&](int node) ->bool{
+        auto visit = [&](this auto&& self ,int node) ->bool{
             vis[node]=1;
             if(node == destination ) return true;
             for(auto& it : list[node]){
                 if(vis[it] == 1 ) continue;
-                if(visit(it)) return true;
+                if(self(it)) return true;
             }
             return false;
         };
