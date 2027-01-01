@@ -477,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1383-maximum-performance-of-a-team](https://github.com/AkshatSinghNayal/leetcode/tree/master/1383-maximum-performance-of-a-team) |
 | [1422-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/AkshatSinghNayal/leetcode/tree/master/1422-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/AkshatSinghNayal/leetcode/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/AkshatSinghNayal/leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/AkshatSinghNayal/leetcode/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1818-minimum-absolute-sum-difference](https://github.com/AkshatSinghNayal/leetcode/tree/master/1818-minimum-absolute-sum-difference) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/AkshatSinghNayal/leetcode/tree/master/1851-minimum-interval-to-include-each-query) |
@@ -716,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/AkshatSinghNayal/leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1514-path-with-maximum-probability](https://github.com/AkshatSinghNayal/leetcode/tree/master/1514-path-with-maximum-probability) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/AkshatSinghNayal/leetcode/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/AkshatSinghNayal/leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1548-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/AkshatSinghNayal/leetcode/tree/master/1548-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/AkshatSinghNayal/leetcode/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1584-min-cost-to-connect-all-points](https://github.com/AkshatSinghNayal/leetcode/tree/master/1584-min-cost-to-connect-all-points) |
@@ -1126,6 +1128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created By  [A
 | [1406-stone-game-iii](https://github.com/AkshatSinghNayal/leetcode/tree/master/1406-stone-game-iii) |
 | [1463-cherry-pickup-ii](https://github.com/AkshatSinghNayal/leetcode/tree/master/1463-cherry-pickup-ii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/AkshatSinghNayal/leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/AkshatSinghNayal/leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/AkshatSinghNayal/leetcode/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 | [1872-stone-game-viii](https://github.com/AkshatSinghNayal/leetcode/tree/master/1872-stone-game-viii) |
 | [1955-count-number-of-special-subsequences](https://github.com/AkshatSinghNayal/leetcode/tree/master/1955-count-number-of-special-subsequences) |
