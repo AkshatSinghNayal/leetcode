@@ -10,9 +10,7 @@ public:
         int result = INT_MAX;
 
         for(int j = start+1; j < end; j++){
-            int cost = (cuts[end]-cuts[start])
-                       + solve(cuts,start,j,mp)
-                       + solve(cuts,j,end,mp);
+            int cost = (cuts[end]-cuts[start])+ solve(cuts,start,j,mp)+ solve(cuts,j,end,mp);
 
             result = min(result,cost);
         }
